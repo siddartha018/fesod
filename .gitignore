@@ -1,5 +1,4 @@
 .idea/
-.vscode/
 */.settings/
 *.idea
 .DS_Store
@@ -37,3 +36,5 @@ website/yarn-error.log*
 **/.cifuzz-corpus/
 **/fuzz_corpus/
 **/resources/**/fuzz/*Inputs/
+config.bat
+node_modules
